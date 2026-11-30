@@ -1,5 +1,9 @@
 # 婴幼儿知识库
 
+**阅读方法：**点 PDF 后若出现“无法渲染代码块”或“无法加载 PDF”，可点下方“下载原文”，或点文件页面右上角的向下箭头（Download raw file），保存后用系统 PDF 阅读器打开。在线预览是否正常与下载文件是否完整需要分别核验。
+
+**[下载全部原文 PDF 压缩包（13 篇）](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/%E5%85%A8%E9%83%A8%E5%8E%9F%E6%96%87PDF.zip)**：解压后按维度和四类目录阅读。
+
 按十个维度分别存放，每维下设 1_指南、2_综述、3_论文、4_百科。资料目录内只保存原文 PDF；文件名使用来源编号和原文标题，不含采集日期。
 
 本批记录覆盖 2026-11-27 至 2026-11-30，共 31 条去重记录。已取得并核验可分享的原文 PDF 13 篇；其余 18 条尚未放入公开仓库（含已下载本地但转载许可受限、下载拦截、原来源为网页等情况），列于 [待补原文清单.csv](待补原文清单.csv)，不计为已上传全文。
@@ -8,18 +12,36 @@
 
 四类是项目来源分类，不等同于医学证据质量等级。自动采集资料仍待人工审核。原文许可、来源链接和 SHA256 见 [资料索引.csv](资料索引.csv)。
 
-| 维度 | 指南 | 综述 | 论文 | 百科 |
-|---|---:|---:|---:|---:|
-| [D01 语音构音评估](D01_语音构音评估/) | 0 | 1 | 0 | 0 |
-| [D02 生长发育监测](D02_生长发育监测/) | 0 | 1 | 1 | 3 |
-| [D03 发音纠正](D03_发音纠正/) | 0 | 0 | 0 | 0 |
-| [D04 粗大运动发育](D04_粗大运动发育/) | 0 | 1 | 0 | 0 |
-| [D05 精细运动发育](D05_精细运动发育/) | 0 | 0 | 1 | 0 |
-| [D06 语言发展](D06_语言发展/) | 0 | 0 | 0 | 0 |
-| [D07 儿童安全评估](D07_儿童安全评估/) | 0 | 1 | 0 | 0 |
-| [D08 饮食多样性监测](D08_饮食多样性监测/) | 0 | 0 | 0 | 0 |
-| [D09 膳食营养指导](D09_膳食营养指导/) | 0 | 0 | 1 | 0 |
-| [D10 社会情绪发展](D10_社会情绪发展/) | 0 | 1 | 0 | 2 |
+| 维度 | 指南 | 综述 | 论文 | 百科 | 下载本维度 |
+|---|---:|---:|---:|---:|---|
+| [D01 语音构音评估](D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/) | 0 | 1 | 0 | 0 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0.zip) |
+| [D02 生长发育监测](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/) | 0 | 1 | 1 | 3 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B.zip) |
+| [D03 发音纠正](D03_%E5%8F%91%E9%9F%B3%E7%BA%A0%E6%AD%A3/) | 0 | 0 | 0 | 0 | 暂无PDF |
+| [D04 粗大运动发育](D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 0 | 1 | 0 | 0 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2.zip) |
+| [D05 精细运动发育](D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 0 | 0 | 1 | 0 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2.zip) |
+| [D06 语言发展](D06_%E8%AF%AD%E8%A8%80%E5%8F%91%E5%B1%95/) | 0 | 0 | 0 | 0 | 暂无PDF |
+| [D07 儿童安全评估](D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0/) | 0 | 1 | 0 | 0 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0.zip) |
+| [D08 饮食多样性监测](D08_%E9%A5%AE%E9%A3%9F%E5%A4%9A%E6%A0%B7%E6%80%A7%E7%9B%91%E6%B5%8B/) | 0 | 0 | 0 | 0 | 暂无PDF |
+| [D09 膳食营养指导](D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC/) | 0 | 0 | 1 | 0 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC.zip) |
+| [D10 社会情绪发展](D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/) | 0 | 1 | 0 | 2 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95.zip) |
+
+每份原文的阅读与下载入口：
+
+| 维度 | 类别 | 原文标题 | 文件入口 |
+|---|---|---|---|
+| D01 语音构音评估 | 综述 | Characteristics of Speech Sound Development in Preterm-Born Children: A Scoping Review. | [在线预览](D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/2_%E7%BB%BC%E8%BF%B0/PMID_42886661_Characteristics_of_Speech_Sound_Development_in_Preterm-Born_Children_A_Scoping_Review.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/2_%E7%BB%BC%E8%BF%B0/PMID_42886661_Characteristics_of_Speech_Sound_Development_in_Preterm-Born_Children_A_Scoping_Review.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13674721.1/PMC13674721.1.pdf) |
+| D02 生长发育监测 | 综述 | The Science of Growth Monitoring: Beyond the Basics. | [在线预览](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/2_%E7%BB%BC%E8%BF%B0/PMID_41749518_The_Science_of_Growth_Monitoring_Beyond_the_Basics.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/2_%E7%BB%BC%E8%BF%B0/PMID_41749518_The_Science_of_Growth_Monitoring_Beyond_the_Basics.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12939504.1/PMC12939504.1.pdf) |
+| D02 生长发育监测 | 论文 | Global assessment of childhood growth monitoring: cross-sectional survey of national policies and practices. | [在线预览](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/3_%E8%AE%BA%E6%96%87/PMID_41645838_Global_assessment_of_childhood_growth_monitoring_cross-sectional_survey_of_national_policies_and_practice.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/3_%E8%AE%BA%E6%96%87/PMID_41645838_Global_assessment_of_childhood_growth_monitoring_cross-sectional_survey_of_national_policies_and_practice.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12878480.1/PMC12878480.1.pdf) |
+| D02 生长发育监测 | 百科 | Developmental Monitoring and Screening | [在线预览](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/4_%E7%99%BE%E7%A7%91/WEB-CDC-screening_Developmental_Monitoring_and_Screening.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/4_%E7%99%BE%E7%A7%91/WEB-CDC-screening_Developmental_Monitoring_and_Screening.pdf) · [来源站PDF](https://www.cdc.gov/act-early/media/pdfs/2025/05/Developmental-Monitoring-and-Screening.pdf?download=1) |
+| D02 生长发育监测 | 百科 | Your baby at 12 months | [在线预览](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/4_%E7%99%BE%E7%A7%91/WEB-CDC-1year_Your_baby_at_12_months.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/4_%E7%99%BE%E7%A7%91/WEB-CDC-1year_Your_baby_at_12_months.pdf) · [来源站PDF](https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-12-months-Milestone-Moments-Checklist-2021-P.pdf?download=1) |
+| D02 生长发育监测 | 百科 | Your child at 18 months | [在线预览](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/4_%E7%99%BE%E7%A7%91/WEB-CDC-18months_Your_child_at_18_months.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/4_%E7%99%BE%E7%A7%91/WEB-CDC-18months_Your_child_at_18_months.pdf) · [来源站PDF](https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-18-mo-Milestone-Moments-Checklist-2021-P.pdf?download=1) |
+| D04 粗大运动发育 | 综述 | Recent trends of infant motor activity estimation using wearable sensors: A scoping review. | [在线预览](D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/2_%E7%BB%BC%E8%BF%B0/PMID_42993857_Recent_trends_of_infant_motor_activity_estimation_using_wearable_sensors_A_scoping_review.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/2_%E7%BB%BC%E8%BF%B0/PMID_42993857_Recent_trends_of_infant_motor_activity_estimation_using_wearable_sensors_A_scoping_review.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13743042.1/PMC13743042.1.pdf) |
+| D05 精细运动发育 | 论文 | Beyond Gross Motor Function: The Association Between Fine Motor Skills and Cognitive Development in Treated SMA Type 1 | [在线预览](D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/3_%E8%AE%BA%E6%96%87/PMID_42941513_Beyond_Gross_Motor_Function_The_Association_Between_Fine_Motor_Skills_and_Cognitive_Development_in_Treate.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/3_%E8%AE%BA%E6%96%87/PMID_42941513_Beyond_Gross_Motor_Function_The_Association_Between_Fine_Motor_Skills_and_Cognitive_Development_in_Treate.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13705689.1/PMC13705689.1.pdf) |
+| D07 儿童安全评估 | 综述 | Preventing domestic accidents in families with children: a scoping review. | [在线预览](D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0/2_%E7%BB%BC%E8%BF%B0/PMID_42239735_Preventing_domestic_accidents_in_families_with_children_a_scoping_review.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0/2_%E7%BB%BC%E8%BF%B0/PMID_42239735_Preventing_domestic_accidents_in_families_with_children_a_scoping_review.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13229063.1/PMC13229063.1.pdf) |
+| D09 膳食营养指导 | 论文 | Effect of nutrition counseling on complementary feeding practices among mothers with children aged 6-23 months in West Gojjam Zone, Northwest Ethiopia: A cluster-randomized controlled trial. | [在线预览](D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC/3_%E8%AE%BA%E6%96%87/PMID_42955999_Effect_of_nutrition_counseling_on_complementary_feeding_practices_among_mothers_with_children_aged_6-23_m.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC/3_%E8%AE%BA%E6%96%87/PMID_42955999_Effect_of_nutrition_counseling_on_complementary_feeding_practices_among_mothers_with_children_aged_6-23_m.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13718931.1/PMC13718931.1.pdf) |
+| D10 社会情绪发展 | 综述 | The Effectiveness of Early Intervention Programs for Children Aged 0-3: A Systematic Review and Meta-Analysis. | [在线预览](D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/2_%E7%BB%BC%E8%BF%B0/PMID_42940643_The_Effectiveness_of_Early_Intervention_Programs_for_Children_Aged_0-3_A_Systematic_Review_and_Meta-Analy.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/2_%E7%BB%BC%E8%BF%B0/PMID_42940643_The_Effectiveness_of_Early_Intervention_Programs_for_Children_Aged_0-3_A_Systematic_Review_and_Meta-Analy.pdf) · [来源站PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13702888.1/PMC13702888.1.pdf) |
+| D10 社会情绪发展 | 百科 | Your baby at 2 months | [在线预览](D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/4_%E7%99%BE%E7%A7%91/CDC-D10-2M_Your_baby_at_2_months.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/4_%E7%99%BE%E7%A7%91/CDC-D10-2M_Your_baby_at_2_months.pdf) · [来源站PDF](https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-2-months-Milestone-Moments-Checklist-2021-P.pdf?download=1) |
+| D10 社会情绪发展 | 百科 | Your child at 2 years | [在线预览](D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/4_%E7%99%BE%E7%A7%91/CDC-D10-2Y_Your_child_at_2_years.pdf) · [下载原文](https://github.com/liuyang450/-/raw/refs/heads/main/D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/4_%E7%99%BE%E7%A7%91/CDC-D10-2Y_Your_child_at_2_years.pdf) · [来源站PDF](https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-2-yrs-Milestone-Moments-Checklist-2021-P.pdf?download=1) |
 
 CDC资料来源：美国疾病控制与预防中心（CDC）；保持原始文件，官方站点免费提供。本知识库的转载不代表CDC、HHS或美国政府认可或推荐本项目。CDC原文下载入口见资料索引pdf_url；机构资料使用政策：https://www.cdc.gov/other/agencymaterials.html。
 
