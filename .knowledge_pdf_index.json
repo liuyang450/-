@@ -23,5 +23,23 @@
     "下载包/D09_膳食营养指导.zip",
     "下载包/D10_社会情绪发展.zip",
     "下载包/全部原文PDF.zip"
+  ],
+  "generated_site_paths": [
+    "docs/.nojekyll",
+    "docs/all-pdfs.zip",
+    "docs/index.html",
+    "docs/pdf/D01-2-42886661.pdf",
+    "docs/pdf/D02-2-41749518.pdf",
+    "docs/pdf/D02-3-41645838.pdf",
+    "docs/pdf/D02-4-WEB-CDC-18months.pdf",
+    "docs/pdf/D02-4-WEB-CDC-1year.pdf",
+    "docs/pdf/D02-4-WEB-CDC-screening.pdf",
+    "docs/pdf/D04-2-42993857.pdf",
+    "docs/pdf/D05-3-42941513.pdf",
+    "docs/pdf/D07-2-42239735.pdf",
+    "docs/pdf/D09-3-42955999.pdf",
+    "docs/pdf/D10-2-42940643.pdf",
+    "docs/pdf/D10-4-CDC-D10-2M.pdf",
+    "docs/pdf/D10-4-CDC-D10-2Y.pdf"
   ]
 }
