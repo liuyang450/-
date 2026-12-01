@@ -16,18 +16,18 @@
 
 专项扩充目标：十个维度×四类×每格10篇，共400篇。当前 25 / 40 格达到10篇；各格缺口见 [扩充进度.csv](扩充进度.csv)。跨维度按主要维度计数，相关维度不重复计数。
 
-| 维度 | 指南 | 综述 | 论文 | 百科 | 下载本维度 |
+| 维度 | 指南 | 综述 | 论文 | 百科
 |---|---:|---:|---:|---:|---|
-| [D01 语音构音评估](D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/) | 0 | 10 | 10 | 2 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0.zip) |
-| [D02 生长发育监测](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/) | 10 | 10 | 10 | 11 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B.zip) |
-| [D03 发音纠正](D03_%E5%8F%91%E9%9F%B3%E7%BA%A0%E6%AD%A3/) | 4 | 10 | 10 | 3 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D03_%E5%8F%91%E9%9F%B3%E7%BA%A0%E6%AD%A3.zip) |
-| [D04 粗大运动发育](D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 9 | 10 | 10 | 5 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2.zip) |
-| [D05 精细运动发育](D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 4 | 10 | 10 | 6 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2.zip) |
-| [D06 语言发展](D06_%E8%AF%AD%E8%A8%80%E5%8F%91%E5%B1%95/) | 8 | 10 | 10 | 6 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D06_%E8%AF%AD%E8%A8%80%E5%8F%91%E5%B1%95.zip) |
-| [D07 儿童安全评估](D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0/) | 5 | 10 | 10 | 10 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0.zip) |
-| [D08 饮食多样性监测](D08_%E9%A5%AE%E9%A3%9F%E5%A4%9A%E6%A0%B7%E6%80%A7%E7%9B%91%E6%B5%8B/) | 2 | 10 | 10 | 0 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D08_%E9%A5%AE%E9%A3%9F%E5%A4%9A%E6%A0%B7%E6%80%A7%E7%9B%91%E6%B5%8B.zip) |
-| [D09 膳食营养指导](D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC/) | 10 | 10 | 10 | 11 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC.zip) |
-| [D10 社会情绪发展](D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/) | 7 | 10 | 10 | 7 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95.zip) |
+| [D01 语音构音评估](D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/) | 0 | 10 | 10 | 2 |
+| [D02 生长发育监测](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/) | 10 | 10 | 10 | 11 |
+| [D03 发音纠正](D03_%E5%8F%91%E9%9F%B3%E7%BA%A0%E6%AD%A3/) | 4 | 10 | 10 | 3 |
+| [D04 粗大运动发育](D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 9 | 10 | 10 | 5 |
+| [D05 精细运动发育](D05_%E7%B2%BE%E7%BB%86%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 4 | 10 | 10 | 6 |
+| [D06 语言发展](D06_%E8%AF%AD%E8%A8%80%E5%8F%91%E5%B1%95/) | 8 | 10 | 10 | 6 |
+| [D07 儿童安全评估](D07_%E5%84%BF%E7%AB%A5%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0/) | 5 | 10 | 10 | 10 |
+| [D08 饮食多样性监测](D08_%E9%A5%AE%E9%A3%9F%E5%A4%9A%E6%A0%B7%E6%80%A7%E7%9B%91%E6%B5%8B/) | 2 | 10 | 10 | 0 |
+| [D09 膳食营养指导](D09_%E8%86%B3%E9%A3%9F%E8%90%A5%E5%85%BB%E6%8C%87%E5%AF%BC/) | 10 | 10 | 10 | 11 |
+| [D10 社会情绪发展](D10_%E7%A4%BE%E4%BC%9A%E6%83%85%E7%BB%AA%E5%8F%91%E5%B1%95/) | 7 | 10 | 10 | 7 |
 
 每份原文的阅读与下载入口：
 
