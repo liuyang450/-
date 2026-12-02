@@ -1,5 +1,6 @@
 {
   "generated_paths": [
+    "D01_语音构音评估/1_指南/GOV-DfE-Development-Matters-2023_Development_Matters_Non-statutory_curriculum_guidance_for_the_early_years_foundation_stage.pdf",
     "D01_语音构音评估/2_综述/PMID_29565974_Towards_an_integrated_view_of_vocal_development.pdf",
     "D01_语音构音评估/2_综述/PMID_31841365_Early_Speech_and_Language_Development_in_Children_With_Nonsyndromic_Cleft_Lip_and_or_Palate_A_Meta-Analys.pdf",
     "D01_语音构音评估/2_综述/PMID_31984204_Canonical_Babbling_A_Marker_for_Earlier_Identification_of_Late_Detected_Developmental_Disorders.pdf",
@@ -336,6 +337,7 @@
   "generated_site_paths": [
     "docs/.nojekyll",
     "docs/index.html",
+    "docs/pdf/D01-1-GOV-DfE-Development-Matters-2023.pdf",
     "docs/pdf/D01-2-29565974.pdf",
     "docs/pdf/D01-2-31841365.pdf",
     "docs/pdf/D01-2-31984204.pdf",
