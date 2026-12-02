@@ -18,7 +18,7 @@
 
 | 维度 | 指南 | 综述 | 论文 | 百科 | 下载本维度 |
 |---|---:|---:|---:|---:|---|
-| [D01 语音构音评估](D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/) | 1 | 10 | 10 | 2 | 原文 PDF 见下方索引 |
+| [D01 语音构音评估](D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0/) | 1 | 10 | 10 | 2 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D01_%E8%AF%AD%E9%9F%B3%E6%9E%84%E9%9F%B3%E8%AF%84%E4%BC%B0.zip) |
 | [D02 生长发育监测](D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B/) | 10 | 10 | 10 | 11 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D02_%E7%94%9F%E9%95%BF%E5%8F%91%E8%82%B2%E7%9B%91%E6%B5%8B.zip) |
 | [D03 发音纠正](D03_%E5%8F%91%E9%9F%B3%E7%BA%A0%E6%AD%A3/) | 4 | 10 | 10 | 3 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D03_%E5%8F%91%E9%9F%B3%E7%BA%A0%E6%AD%A3.zip) |
 | [D04 粗大运动发育](D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2/) | 9 | 10 | 10 | 5 | [下载ZIP](https://github.com/liuyang450/-/raw/refs/heads/main/%E4%B8%8B%E8%BD%BD%E5%8C%85/D04_%E7%B2%97%E5%A4%A7%E8%BF%90%E5%8A%A8%E5%8F%91%E8%82%B2.zip) |
